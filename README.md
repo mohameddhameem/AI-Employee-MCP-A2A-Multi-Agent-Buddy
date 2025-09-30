@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/mohameddhameem-ai-employee-mcp-a2a-multi-agent-buddy-badge.png)](https://mseep.ai/app/mohameddhameem-ai-employee-mcp-a2a-multi-agent-buddy)
+
 # RAG-A2A-MCP: Multi-Agent Retrieval-Augmented Generation System
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
